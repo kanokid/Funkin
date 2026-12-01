@@ -164,7 +164,7 @@ class StageBuilderState extends MusicBeatState
   {
     if (FlxG.keys.justPressed.H) hudGrp.visible = !hudGrp.visible;
 
-    if (FlxG.keys.justPressed.ESCAPE)
+    if (FlxG.keys.justPressed.ESCAPE || FlxG.keys.justPressed.P)
     {
       if (curFocus == ATTRIBUTES) curFocus = MOVEMENTS;
       else

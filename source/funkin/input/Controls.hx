@@ -988,7 +988,7 @@ class Controls extends FlxActionSet
           case Control.ACCEPT:
             return [Z, SPACE, ENTER];
           case Control.BACK:
-            return [X, BACKSPACE, ESCAPE];
+            return [X, BACKSPACE, ESCAPE, P];
           case Control.PAUSE:
             return [P, ENTER, ESCAPE];
           case Control.RESET:
