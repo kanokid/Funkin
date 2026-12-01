@@ -16,9 +16,6 @@ import funkin.audio.FunkinSound;
 import funkin.ui.AtlasText;
 import openfl.Assets;
 import funkin.ui.mainmenu.MainMenuState;
-#if FEATURE_NEWGROUNDS
-import funkin.api.newgrounds.Medals;
-#end
 #if mobile
 import funkin.util.TouchUtil;
 import funkin.util.SwipeUtil;
@@ -290,12 +287,6 @@ class TitleState extends MusicBeatState
 
       #if FEATURE_HAPTICS
       HapticUtil.vibrate(0.1, 0.5, 0.5);
-      #end
-
-      #if FEATURE_NEWGROUNDS
-      // Award the "Start Game" medal.
-      Medals.award(Medal.StartGame);
-      funkin.api.newgrounds.Events.logStartGame();
       #end
 
       new FlxTimer().start(2, function(tmr:FlxTimer)

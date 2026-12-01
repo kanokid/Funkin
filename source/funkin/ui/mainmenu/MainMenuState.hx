@@ -32,14 +32,10 @@ import funkin.util.WindowUtil;
 import funkin.mobile.ui.FunkinButton;
 import funkin.util.MathUtil;
 import funkin.util.TouchUtil;
-import funkin.api.newgrounds.Referral;
 import funkin.ui.mainmenu.UpgradeSparkle;
 import flixel.group.FlxSpriteGroup.FlxTypedSpriteGroup;
 #if FEATURE_DISCORD_RPC
 import funkin.api.discord.DiscordClient;
-#end
-#if FEATURE_NEWGROUNDS
-import funkin.api.newgrounds.NewgroundsClient;
 #end
 #if mobile
 import funkin.mobile.input.ControlsHandler;
@@ -320,12 +316,6 @@ class MainMenuState extends MusicBeatState
 
     leftWatermarkText.text = Constants.VERSION;
 
-    #if FEATURE_NEWGROUNDS
-    if (NewgroundsClient.instance.isLoggedIn())
-    {
-      leftWatermarkText.text += ' | Newgrounds: Logged in as ${NewgroundsClient.instance.user?.name}';
-    }
-    #end
   }
 
   function playMenuMusic():Void
@@ -409,7 +399,7 @@ class MainMenuState extends MusicBeatState
 
   function selectMerch()
   {
-    Referral.doMerchReferral();
+    WindowUtil.openURL(Constants.URL_MERCH_FALLBACK);
     uiStateMachine.transition(Idle);
   }
   #end

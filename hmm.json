@@ -55,12 +55,6 @@
       "url": "https://github.com/LimeExtensions/extension-iarcore"
     },
     {
-      "name": "extension-webviewcore",
-      "type": "git",
-      "ref": "98c059722491b182ee932ff47c5d7b564c967165",
-      "url": "https://github.com/LimeExtensions/extension-webviewcore"
-    },
-    {
       "name": "flixel",
       "type": "git",
       "ref": "141f23c400c0508c76d5a09a143f5ce6790f8122",
@@ -131,7 +125,7 @@
     {
       "name": "hxcpp",
       "type": "git",
-      "ref": "0376e9b19af9a4d91f9d9afc131a358467856a10",
+      "ref": "0a1a442fd058e5dc48c726904d3e473f4082039d",
       "url": "https://github.com/FunkinCrew/hxcpp"
     },
     {
@@ -188,15 +182,8 @@
     {
       "name": "lime",
       "type": "git",
-      "ref": "268dacfb2609766e14bef9ea5b669e91501852d2",
+      "ref": "278d71195a3a624eeff8a1921d2be749a8418564",
       "url": "https://github.com/FunkinCrew/lime"
-    },
-    {
-      "name": "newgrounds",
-      "type": "git",
-      "dir": null,
-      "ref": "60162762e6ca65da011ffee7a6617f547ea5dff9",
-      "url": "https://github.com/FunkinCrew/Newgrounds"
     },
     {
       "name": "openfl",

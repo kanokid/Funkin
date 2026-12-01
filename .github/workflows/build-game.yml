@@ -170,11 +170,6 @@ jobs:
           cd .haxelib/hxcpp/git/tools/hxcpp
           haxe compile.hxml
           cd ../../../../..
-      - name: Populate .env
-        run: |
-          touch .env
-          grep API_NG_APP_ID .env || echo API_NG_APP_ID=${{ secrets.API_NG_APP_ID }} >> .env
-          grep API_NG_ENC_KEY .env || echo API_NG_ENC_KEY=${{ secrets.API_NG_ENC_KEY }} >> .env
       - name: Build game (windows)
         if: ${{ matrix.target == 'windows' }}
         run: |
@@ -274,11 +269,6 @@ jobs:
         run: |
           haxelib run lime rebuild cpp -64
           git -C .haxelib/lime/git status || true
-      - name: Populate .env
-        run: |
-          touch .env
-          grep API_NG_APP_ID .env || echo API_NG_APP_ID=${{ secrets.API_NG_APP_ID }} >> .env
-          grep API_NG_ENC_KEY .env || echo API_NG_ENC_KEY=${{ secrets.API_NG_ENC_KEY }} >> .env
       - name: Build game
         run: |
           haxelib run lime build ${{ matrix.target }} -v -release --times $BUILD_DEFINES
