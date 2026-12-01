@@ -36,8 +36,8 @@
 -cp source
 -D HARDCODED_CREDITS
 -D funkin=0.8.7
+-D CENSOR_EXPLETIVES
 -D POLYMOD_SCRIPT_EXT=.hscript
--D NO_CENSOR_EXPLETIVES
 -D haxeui_dont_impose_base_class
 -D lime-webgl
 -D FEATURE_TOUCH_HERE_TO_PLAY

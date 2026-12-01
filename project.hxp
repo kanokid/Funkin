@@ -800,8 +800,7 @@ class Project extends HXProject
     // Should be true only on debug mobile builds.
     TESTING_ADS.apply(this, isDebug() && FEATURE_MOBILE_ADVERTISEMENTS.isEnabled(this));
 
-    // Should be true on mobile builds.
-    CENSOR_EXPLETIVES.apply(this, isMobile());
+    CENSOR_EXPLETIVES.apply(this, true);
 
     // Should be true on Android.
     // Some Android devices support native blends, but it causes issues

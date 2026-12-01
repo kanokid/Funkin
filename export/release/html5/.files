@@ -1485,6 +1485,7 @@ export/release/html5/bin/assets/shared/sounds/stickersounds/keys/keyClick5.mp3
 export/release/html5/bin/assets/shared/sounds/stickersounds/keys/keyClick3.mp3
 export/release/html5/bin/assets/shared/sounds/stickersounds/keys/keyClick9.mp3
 export/release/html5/bin/assets/videos/videos/gunsCutscene.mkv
+export/release/html5/bin/assets/videos/videos/darnellCutscene-censored.mp4
 export/release/html5/bin/assets/videos/videos/stressPicoCutscene-censored.mkv
 export/release/html5/bin/assets/videos/videos/stressCutscene.mkv
 export/release/html5/bin/assets/videos/videos/blazinCutscene.mp4
@@ -1492,7 +1493,6 @@ export/release/html5/bin/assets/videos/videos/mobileRelease.mp4
 export/release/html5/bin/assets/videos/videos/encoding_info.txt
 export/release/html5/bin/assets/videos/videos/stressCutscene-censored.mkv
 export/release/html5/bin/assets/videos/videos/stressPicoCutscene.mkv
-export/release/html5/bin/assets/videos/videos/darnellCutscene.mp4
 export/release/html5/bin/assets/videos/videos/introSelect.mp4
 export/release/html5/bin/assets/videos/videos/2hotCutscene.mp4
 export/release/html5/bin/assets/videos/videos/subtitle_info.txt
