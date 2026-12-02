@@ -110999,19 +110999,10 @@ funkin_Preferences.set_framerate = function(value) {
 	return 60;
 };
 funkin_Preferences.get_naughtyness = function() {
-	var tmp = funkin_save_Save != null ? funkin_save_Save.get_instance() : null;
-	var tmp1 = tmp != null ? tmp.get_options() : null;
-	var tmp = tmp1 != null ? tmp1.naughtyness : null;
-	if(tmp != null) {
-		return tmp;
-	} else {
-		return true;
-	}
+	return false;
 };
 funkin_Preferences.set_naughtyness = function(value) {
-	funkin_save_Save.get_instance().get_options().naughtyness = value;
-	funkin_save_Save.system.flush();
-	return value;
+	return false;
 };
 funkin_Preferences.get_downscroll = function() {
 	var tmp = funkin_save_Save != null ? funkin_save_Save.get_instance() : null;
@@ -283690,9 +283681,6 @@ funkin_ui_options_PreferencesMenu.prototype = $extend(funkin_ui_Page.prototype,{
 		this.itemDescBox.updateHitbox();
 	}
 	,createPrefItems: function() {
-		this.createPrefItemCheckbox("Naughtyness","When enabled, raunchy content (such as swearing, etc.) is displayed.",function(value) {
-			funkin_Preferences.set_naughtyness(value);
-		},funkin_Preferences.get_naughtyness());
 		this.createPrefItemCheckbox("Downscroll","When enabled, notes move downwards toward the strumline at the bottom of the screen.",function(value) {
 			funkin_Preferences.set_downscroll(value);
 		},funkin_Preferences.get_downscroll());
@@ -382512,6 +382500,7 @@ polymod_hscript__$internal_Parser.get_preprocesorValues = function() {
 		_g.h["NO_FEATURE_STAGE_EDITOR"] = "1";
 		_g.h["NO_FEATURE_SCREENSHOTS"] = "1";
 		_g.h["NO_FEATURE_RESULTS_DEBUG"] = "1";
+		_g.h["NO_FEATURE_NAUGHTYNESS"] = "1";
 		_g.h["NO_FEATURE_MOBILE_IAR"] = "1";
 		_g.h["NO_FEATURE_MOBILE_IAP"] = "1";
 		_g.h["NO_FEATURE_MOBILE_AGESIGNALS"] = "1";
@@ -382539,6 +382528,7 @@ polymod_hscript__$internal_Parser.get_preprocesorValues = function() {
 		_g.h["NO-FEATURE-STAGE-EDITOR"] = "1";
 		_g.h["NO-FEATURE-SCREENSHOTS"] = "1";
 		_g.h["NO-FEATURE-RESULTS-DEBUG"] = "1";
+		_g.h["NO-FEATURE-NAUGHTYNESS"] = "1";
 		_g.h["NO-FEATURE-MOBILE-IAR"] = "1";
 		_g.h["NO-FEATURE-MOBILE-IAP"] = "1";
 		_g.h["NO-FEATURE-MOBILE-AGESIGNALS"] = "1";
@@ -382628,7 +382618,6 @@ polymod_hscript__$internal_Parser.get_preprocesorValues = function() {
 		_g.h["FEATURE_POLYMOD_MODS"] = "1";
 		_g.h["FEATURE_PARTIAL_SOUNDS"] = "1";
 		_g.h["FEATURE_OPEN_URL"] = "1";
-		_g.h["FEATURE_NAUGHTYNESS"] = "1";
 		_g.h["FEATURE_LOG_TRACE"] = "1";
 		_g.h["FEATURE_FUNKVIS"] = "1";
 		_g.h["FEATURE_FILE_DROP"] = "1";
@@ -382638,7 +382627,6 @@ polymod_hscript__$internal_Parser.get_preprocesorValues = function() {
 		_g.h["FEATURE-POLYMOD-MODS"] = "1";
 		_g.h["FEATURE-PARTIAL-SOUNDS"] = "1";
 		_g.h["FEATURE-OPEN-URL"] = "1";
-		_g.h["FEATURE-NAUGHTYNESS"] = "1";
 		_g.h["FEATURE-LOG-TRACE"] = "1";
 		_g.h["FEATURE-FUNKVIS"] = "1";
 		_g.h["FEATURE-FILE-DROP"] = "1";
@@ -420455,7 +420443,7 @@ funkin_util_Constants.URL_ITCH = "https://ninja-muffin24.itch.io/funkin";
 funkin_util_Constants.URL_NEWGROUNDS = "https://www.newgrounds.com/portal/view/770371";
 funkin_util_Constants.URL_KICKSTARTER = "https://www.kickstarter.com/projects/funkin/friday-night-funkin-the-full-ass-game/";
 funkin_util_Constants.GIT_BRANCH = "main";
-funkin_util_Constants.GIT_HASH = "59e65e4";
+funkin_util_Constants.GIT_HASH = "1cc13da";
 funkin_util_Constants.GIT_HAS_LOCAL_CHANGES = true;
 funkin_util_Constants.LIBRARY_VERSIONS = ["FlxPartialSound git(https://github.com/FunkinCrew/FlxPartialSound.git/:13a0949395250216b9b500ca0731b46841e46085","astc-compressor git(https://github.com/KarimAkra/astc-compressor/:6c0fa6f46d3547ca58859b6ede87e659018a7ff5","extension-admob git(https://github.com/FunkinCrew/extension-admob/:68fc73c4090c5765709597b68fbe87389f3548c0","extension-agesignals git(https://github.com/FunkinCrew/extension-agesignals/:dd3f56ccbb313a43d40cba8826fca2b1ec7c7e5d","extension-androidtools haxelib(2.2.2)","dox haxelib(1.6.0)","extension-haptics git(https://github.com/LimeExtensions/extension-haptics/:8978b34b437f943a0d164bd6b3d8b69bd0025081","extension-iapcore git(https://github.com/LimeExtensions/extension-iapcore/:5fbb4a8e56ff0f4d8ffc71b561d57a367419ead8","extension-iarcore git(https://github.com/LimeExtensions/extension-iarcore/:a78e49fe69feecef9abcdbcfd08ccc510ed00c6c","flixel git(https://github.com/FunkinCrew/flixel/:141f23c400c0508c76d5a09a143f5ce6790f8122","flixel-addons git(https://github.com/FunkinCrew/flixel-addons/:7628435364c4a45440d1e5db656741b66a8cd2ec","flixel-animate git(https://github.com/MaybeMaru/flixel-animate/:c5e3393c70b71a191f20fa902114cea92042e486","format haxelib(3.8.0)","svg haxelib(1.1.3)","funkin.vis git(https://github.com/FunkinCrew/funkVis/:02bada154b474c2554709b9d12aef0cbf0da3ec9","grig.audio git(https://github.com/FunkinCrew/grig.audio/src:6409f3c6d1b4c52176813d3ede86c0d34e8af2c1","tink_core haxelib(1.26.0)","hamcrest haxelib(3.0.0)","haxeui-core git(https://github.com/FunkinCrew/haxeui-core/:998534fb830450ca1e60c47a9524af5730431145","haxeui-flixel git(https://github.com/haxeui/haxeui-flixel/:100f2c96beab619cfe72c567a058c41c71e3e998","hxcpp git(https://github.com/FunkinCrew/hxcpp/:0a1a442fd058e5dc48c726904d3e473f4082039d","hxcpp-debug-server git(https://github.com/FunkinCrew/hxcpp-debugger/hxcpp-debug-server:7459934666a473a4cc4d066ba4a93ef92f1ce94c","hxdiscord_rpc haxelib(1.3.0)","hxjsonast git(https://github.com/nadako/hxjsonast//:20e72cc68c823496359775ac1f06500e67f189d5","hxgamemode haxelib(1.0.1)","hxp haxelib(1.3.0)","hxvlc haxelib(2.3.0)","json2object git(https://github.com/FunkinCrew/json2object/:dc945d58c1239a6ab6e37e0a6c128387193c9af5","jsonpatch haxelib(1.1.0)","jsonpath haxelib(1.1.0)","lime git(https://github.com/FunkinCrew/lime/:278d71195a3a624eeff8a1921d2be749a8418564","openfl git(https://github.com/FunkinCrew/openfl/:74a51908a116d6df74be1083e219abb9fa057636","polymod git(https://github.com/FunkinCrew/polymod/:acfdc2e26722f20339a2bc0cc8cd7dd5fe0c6b5e","thx.core git(https://github.com/fponticelli/thx.core/:2bf2b992e06159510f595554e6b952e47922f128","thx.semver git(https://github.com/fponticelli/thx.semver/:bdb191fe7cf745c02a980749906dbf22719e200b"];
 funkin_util_Constants.COLOR_HEALTH_BAR_RED = -65536;
